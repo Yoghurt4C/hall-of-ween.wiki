@@ -61,4 +61,4 @@ This will result in your Bag being a guaranteed drop from all `skeleton`s from `
 This will result in your Bag dropping from every dyed `sheep` **except** for the `lime sheep`. I hope that this is robust enough for you to fine tune your Bags drop sources, should you choose to. However, if it's still not enough, I suggest using something like KubeJS to directly modify the necessary loot tables. You still need to register the bags with this same JSON if you want them to have colors, though.
 
 #### Loot Tables
-Prease refer to [this page](https://breezewiki.com/minecraft/wiki/Loot_table) because I'm NOT going to walk you through this mess.
+Prease refer to [this page](https://breezewiki.com/minecraft/wiki/Loot_table) because I'm NOT going to walk you through this mess. I suggest using the `minecraft:barter` type because you get access to the same context, which is basically just the entity (player) trying to open the Trick-or-Treat Bag.
