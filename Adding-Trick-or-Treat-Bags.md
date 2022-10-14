@@ -35,9 +35,9 @@ Here's a list of every available predicate:
 * `negate_starts_with`: Opposite of the condition above.
 * `ends_with`: The identifier's path of the target entity's loot table has to **end with** the specified string.
 * `negate_ends_with`: Take a guess.
-* `min_amount`: The guaranteed amount of Bags that can drop from a source.
-* `max_amount`: The maximum amount of Bags that can drop from a source. The total amount is calculated using the Uniform algorithm Mojang uses in loot tables.
-* `chance`: The base chance to drop. Calculated using the algorithm Mojang uses in loot tables.
+* `min_amount`: The guaranteed amount of Bags that can drop from a source. Does not affect matching.
+* `max_amount`: The maximum amount of Bags that can drop from a source. The total amount is calculated using the Uniform algorithm Mojang uses in loot tables. Also does not affect matching.
+* `chance`: The base chance to drop. Calculated using the algorithm Mojang uses in loot tables. Does not affect matching.
 
 "How do I actually use these?", you may ask. Here's how. The `injection_predicates` is an Array of Objects, and every separate object is treated as an OR condition. Every Object can take multiple predicates, which are treated as AND conditions. For example:
 ```json
