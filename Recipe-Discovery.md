@@ -31,7 +31,7 @@ First, you make any Advancement you want (or even take an existing one):
 
 The above advancement will award itself to the Player *only* when the Player consumes a Recipe Sheet tied to a specific Item.
 
-Now that you have your Advancement, just make any Shaped or Shapeless Crafting Recipe:
+Now that you have your Advancement, just make any **Shaped** or **Shapeless** Crafting Recipe:
 ```json
 {
     "type": "minecraft:crafting_shaped",
