@@ -20,7 +20,7 @@ There's not a lot, and most of it should be obvious, so I'll keep explanations s
 
 `name` is the unmodified name of your Container. If you don't specify this, your container will be called "Empty Container".
 
-'model' is the model your Container uses. ***These have to be placed under `modid/assets/models/item/container`***, otherwise the game will not load your model and you'll get [this](https://github.com/Yoghurt4C/hall-of-ween/blob/master/src/main/resources/assets/hallofween/textures/item/container/missingno.png). Do not specify the full path, just your `modid` and the name of your model JSON: If you're adding more folders (like `models/item/container/somefolder/model.json`), you'll want to type in `"model": "modid:somefolder/model"`.
+`model` is the model your Container uses. ***These have to be placed under `modid/assets/models/item/container`***, otherwise the game will not load your model and you'll get [this](https://github.com/Yoghurt4C/hall-of-ween/blob/master/src/main/resources/assets/hallofween/textures/item/container/missingno.png). Do not specify the full path, just your `modid` and the name of your model JSON: If you're adding more folders (like `models/item/container/somefolder/model.json`), you'll want to type in `"model": "modid:somefolder/model"`.
 
 `tooltips` is an Array of Strings, meaning you can put several custom tooltips on a Container. Each separate String is its own line. They're always Translatable, so you can use a lang file to provide translations.
 
