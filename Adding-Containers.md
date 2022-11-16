@@ -88,7 +88,7 @@ This will result in your Container dropping from every dyed `sheep` **except** f
                   },
                   {
                      "condition":"random_chance",
-                     "chance":0.95
+                     "chance":0.0018
                   },
                   {
                      "condition":"entity_properties",
