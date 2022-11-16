@@ -16,7 +16,7 @@ Here's what one of the default Container definitions looks like:
   ]
 }
 ```
-There's not a lot, and most of it should be obvious, so I'll keep explanations short.
+There's not a lot, and most of it should be obvious, so I'll keep explanations short. All of these are technically optional, but issues may arise if some are not specified.
 
 `name` is the unmodified name of your Container. If you don't specify this, your container will be called "Empty Container".
 
