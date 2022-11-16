@@ -62,6 +62,51 @@ This will result in your Container being a guaranteed drop from all `skeleton`s 
 ```
 This will result in your Container dropping from every dyed `sheep` **except** for the `lime sheep`. I hope that this is robust enough for you to fine tune the drop sources for your Containers, should you choose to. However, if it's still not enough, I suggest using something like KubeJS to directly modify the necessary loot tables. You still need to register the bags with this same JSON if you want them to have names and models, though.
 
+### New in 1.1.2
+```json
+{
+   "starts_with":"blocks\\",
+   "ends_with":"_log",
+   "pools":[
+      {
+         "rolls":1,
+         "entries":[
+            {
+               "type":"minecraft:item",
+               "functions":[
+                  {
+                     "function":"set_nbt",
+                     "tag":"{bagId: hidden_trove}"
+                  }
+               ],
+               "conditions":[
+                  {
+                     "condition":"match_tool",
+                     "predicate":{
+                        "tag":"fabric:axes"
+                     }
+                  },
+                  {
+                     "condition":"random_chance",
+                     "chance":0.95
+                  },
+                  {
+                     "condition":"entity_properties",
+                     "entity":"this",
+                     "predicate":{
+                        "type":"minecraft:player"
+                     }
+                  }
+               ],
+               "name":"hallofween:container"
+            }
+         ]
+      }
+   ]
+}
+```
+You can now specify fully featured Loot Pools that will be injected into the target loot tables! However - at least for the time being - you will also have to specify *everything* inside manually. Amount and chance-based predicates don't do anything when the "pools" JsonArray is present and successfully loaded. 
+
 #### Item Models
 If you just want a "2D" model resembling almost every item in the game, copy paste one of their JSONs (or one from this mod) and change the path for your texture. If you need something fancy, however, I recommend using [Blockbench](https://www.blockbench.net/) because it lets you make models faster than you can say Eyjafjallajökull.
 
